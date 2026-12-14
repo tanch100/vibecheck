@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vibecheck-ai"
+version = "0.1.0"
+description = "Catch the mistakes AI coding assistants leave behind: leaked keys, truncated code, SQL injection, invented packages. Zero dependencies."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["vibe-coding", "ai", "security", "linter", "claude-code", "cursor"]
+classifiers = ["Programming Language :: Python :: 3", "Environment :: Console", "Topic :: Security"]
+
+[project.scripts]
+vibecheck = "vibecheck.cli:main"
+
+[tool.setuptools]
+packages = ["vibecheck"]

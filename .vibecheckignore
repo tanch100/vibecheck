@@ -1,0 +1,5 @@
+# rule definitions contain the patterns they look for
+vibecheck/rules.py
+# deliberately vulnerable demo + test fixtures
+examples/*
+tests/*

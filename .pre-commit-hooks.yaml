@@ -1,0 +1,7 @@
+- id: vibecheck
+  name: vibecheck
+  description: Catch leaked keys, truncated AI code and injection bugs before commit.
+  entry: vibecheck --fail-on high
+  language: python
+  pass_filenames: false
+  always_run: true
